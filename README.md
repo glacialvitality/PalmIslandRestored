@@ -1,5 +1,5 @@
 >[!WARNING]
->This module is not tested on console or MMU-enabled. There may be unexpected bugs or crashes.
+>This module is not tested on console or MMU-enabled. There may be unexpected bugs or crashes, and as such, will not be released to SyatiManager at this time. If it's confirmed to work as expected, this notice can be removed.
 
 This works with Super Mario Galaxy 2 (SB4E01). Not sure about other regions. Nintendo Switch port is not supported nor planned.
 
