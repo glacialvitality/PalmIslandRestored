@@ -1,0 +1,7 @@
+{
+  "Version": 1,
+  "Files": [
+    "include/PalmIsland.h",
+    "source/PalmIsland.cpp"
+  ]
+}
